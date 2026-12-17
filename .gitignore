@@ -1,0 +1,21 @@
+# Secrets: real keys live only in .env files
+.env
+*.env
+!.env.example
+
+# Runtime output and state from the running desk
+bots/crypto/desk_log.txt
+trader_crypto/
+*.log
+state/
+orders.json
+plan.json
+portfolio.json
+
+# Local Claude Code settings and machine files
+.claude/settings.local.json
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
